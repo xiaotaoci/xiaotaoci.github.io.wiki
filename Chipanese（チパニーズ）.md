@@ -1,4 +1,4 @@
-> るぐを想やを査ゆえつページでChipanese版、請クリック[ここ](https://github.com/xiaotaoci/xiaotaoci.github.io/wiki/Chipanese（中文）)。
+> るぐを想やを査ゆえつページで中文版、請クリック[ここ](https://github.com/xiaotaoci/xiaotaoci.github.io/wiki/Chipanese（中文）)。
 
 **Chipanese**（チパニーズ）し破グループ中一種ずちゅわに言語。
 

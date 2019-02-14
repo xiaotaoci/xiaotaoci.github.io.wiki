@@ -15,7 +15,11 @@
 
 ## 外观
 
-未完成
+![Ralsei站立](http://imgsrc.baidu.com/forum/pic/item/d5f29301baa1cd11475e5275b412c8fcc2ce2dad.jpg) <br>
+> 这是Ralsei站立时的照片。
+
+![Ralsei](http://imgsrc.baidu.com/forum/pic/item/240ae919972bd40765e5f0a876899e510fb30977.jpg)
+>这是Ralsei在对话框中的微笑脸。
 
 ## 经历
 
@@ -26,13 +30,15 @@
 * *唔...<语C。>
 * Ralsei：@QQ小冰 鬼故事 <br>
 QQ小冰：[语音] <br>
-Ralsei：[图片未完成] <br> 
+Ralsei：![生气](https://raw.githubusercontent.com/Ralsei0/Ralsei/master/%E7%94%9F%E6%B0%94.jpg) <br> 
 ` 你 撤回了成员 QQ小冰 的一条消息`
 * 珍京
 
 ## 轶事
 
-* 未完成
+* 因为小天使的性格，担任 **贱君群** 和 **破群** 两群的管理员。 <br>
+* 十分胆小，有点害怕鬼故事，就是不敢听语音。 ~~后来知道了语音可以转文字就不怕了。~~
+* 喜欢学习，但是非常懒，Chipanese学了一半就坚持不下去了。
 
 ## 其他方面的
 
